@@ -13,3 +13,4 @@ Thumbs.db
 # Sonidos de Mixkit: se bajan con kit/audio/fetch.sh, no se redistribuyen
 estudio-3d/kit/audio/lib/
 .claude/skills/motion-educator/kit/audio/lib/
+.venv/
