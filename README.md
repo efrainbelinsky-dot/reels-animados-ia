@@ -14,11 +14,10 @@ No hace falta saber programar: la instalación la hace Claude Code.
 
 ## Cómo arrancar
 
-1. Bajá el repo:
-   ```
-   git clone <link de este repo>
-   ```
-2. Abrí la carpeta con Claude Code y decile: **"Instalá todo siguiendo SETUP.md"**.
+1. Bajá el repo. Sin instalar nada: entrá a
+   https://github.com/efrainbelinsky-dot/reels-animados-ia/archive/refs/heads/main.zip ,
+   descomprimí el .zip y listo. (Si tenés `git`: `git clone https://github.com/efrainbelinsky-dot/reels-animados-ia.git`.)
+2. Abrí esa carpeta con **Claude Code** (no con el chat común de Claude: tiene que poder correr comandos en tu compu) y decile: **"Instalá todo siguiendo SETUP.md"**. En Mac, Claude va a usar la sección "En Mac" del SETUP.
    Va a instalar Node, Python, ffmpeg y las dependencias que falten, y te va a pedir tu clave de ElevenLabs
    (queda en un archivo `.env` que no se sube a ningún lado).
 3. Hacé tu primer reel:
