@@ -1,0 +1,14 @@
+{
+  "name": "motor-explicativo",
+  "private": true,
+  "version": "0.0.1",
+  "description": "Reels explicativos de motion graphics en español, hechos por Claude Code (nombre provisorio).",
+  "scripts": {
+    "doctor": "hyperframes doctor",
+    "render": "hyperframes render"
+  },
+  "dependencies": {
+    "gsap": "^3.14.2",
+    "hyperframes": "0.9.67"
+  }
+}

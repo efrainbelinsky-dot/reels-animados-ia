@@ -1,0 +1,73 @@
+{
+  "_origen": "Medido el 2026-11-18 sobre 5 reels explicativos de alto alcance. Se puede cambiar con /mi-estilo.",
+  "formato": {
+    "ancho": 1080,
+    "alto": 1920,
+    "fps": 30,
+    "banda_segura_px": [
+      168,
+      1330
+    ]
+  },
+  "color": {
+    "fondo": "#101010",
+    "acento": "#e0a43a",
+    "texto": "#ffffff",
+    "texto_dicho": "#707070",
+    "etiqueta": "#d9d4cf",
+    "aclaracion": "#8a7f75",
+    "saturacion_maxima": 6
+  },
+  "ritmo": {
+    "cambios_por_minuto": 28,
+    "escena_mediana_s": 1.23,
+    "escena_rango_s": [
+      0.6,
+      2.5
+    ],
+    "quieto_maximo_s": 3
+  },
+  "subtitulo": {
+    "top_px": 300,
+    "palabras_por_pantalla": [
+      1,
+      4
+    ],
+    "fuente": "Poppins",
+    "peso_ahora": 700,
+    "peso_dicha": 500,
+    "tamano_px": 64,
+    "clave": "marco de acento (falta definir la firma propia)",
+    "emoji_junto_al_sustantivo": true
+  },
+  "etiquetas": {
+    "fuente": "IBM Plex Mono",
+    "mayusculas": true,
+    "espaciado_px": 6,
+    "linea_termina_en_punto": true
+  },
+  "voz": {
+    "proveedor": "elevenlabs",
+    "palabras_por_minuto_objetivo": [
+      170,
+      190
+    ],
+    "arranca_en_s": 0.0,
+    "musica": false
+  },
+  "guion": {
+    "estructura": [
+      "paradoja",
+      "¿Y entonces…?",
+      "giro",
+      "mecanismo",
+      "remate",
+      "mandáselo a…"
+    ],
+    "hooks": 5,
+    "duracion_s": [
+      80,
+      110
+    ]
+  }
+}

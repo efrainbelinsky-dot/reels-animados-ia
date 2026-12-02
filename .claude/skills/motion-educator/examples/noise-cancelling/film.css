@@ -1,0 +1,223 @@
+/* "How do noise-cancelling headphones erase sound?" Portrait. Amber is the noise, cyan (the accent) the flipped wave,
+   white what reaches the eardrum. Nothing to read above y 230, below y 1490, or in the right 150 px; labels 36 px,
+   the smallest lettering 30 px. */
+:root {
+  --accent: #3fe0ff;
+  --accent-2: #ffb547;
+  --amber: #ffb547;
+  --cyan: #3fe0ff;
+}
+#space {
+  position: absolute;
+  inset: 0;
+}
+.display .ch {
+  text-shadow: none;
+}
+#title {
+  position: absolute;
+  left: var(--safe-left);
+  right: var(--safe-right);
+  top: 262px;
+  font-size: 74px;
+  line-height: 1.08;
+  text-align: left;
+}
+#title .ln,
+#poster .ln,
+#name .ln {
+  display: block;
+}
+#name {
+  position: absolute;
+  left: var(--safe-left);
+  right: var(--safe-right);
+  top: 440px;
+  font-size: 108px;
+  line-height: 1.02;
+  text-align: left;
+}
+#poster {
+  position: absolute;
+  left: var(--safe-left);
+  right: var(--safe-right);
+  top: 268px;
+  font-size: 118px;
+  line-height: 1.04;
+  text-align: left;
+}
+.note,
+.tag {
+  position: absolute;
+  left: var(--safe-left);
+  top: 1190px;
+  margin: 0;
+  padding: 10px 18px;
+  border-radius: 12px;
+  background: rgb(12 13 16 / 0.62);
+  box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.12);
+  color: rgb(255 255 255 / 0.78);
+  font: 600 30px / 1.1 "JetBrains Mono Variable", monospace;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.lane {
+  position: absolute;
+  left: var(--safe-left);
+  margin: 0;
+  padding: 10px 18px;
+  border-radius: 12px;
+  background: rgb(12 13 16 / 0.7);
+  box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.12);
+  color: var(--amber);
+  font: 650 40px / 1 var(--sans);
+}
+.lane.cyan {
+  color: var(--cyan);
+}
+.lane.white {
+  color: #fff;
+}
+.sign {
+  position: absolute;
+  left: 800px;
+  margin: 0;
+  color: var(--t1);
+  font: 300 76px / 1 var(--sans);
+}
+#timeaxis {
+  position: absolute;
+  left: 120px;
+  width: 780px;
+  height: 40px;
+}
+#timeaxis i {
+  position: absolute;
+  left: 0;
+  right: 30px;
+  top: 18px;
+  height: 3px;
+  background: rgb(255 255 255 / 0.7);
+}
+#timeaxis i::after {
+  content: "";
+  position: absolute;
+  right: -26px;
+  top: -10px;
+  border-left: 28px solid rgb(255 255 255 / 0.7);
+  border-top: 11px solid transparent;
+  border-bottom: 11px solid transparent;
+}
+#timeaxis span {
+  position: absolute;
+  left: 300px;
+  top: 34px;
+  color: var(--t1);
+  font: 600 36px / 1 var(--sans);
+}
+#panel {
+  position: absolute;
+  left: var(--safe-left);
+  top: 428px;
+  width: 866px;
+  height: 1056px;
+  border-radius: 34px;
+}
+.ptitle {
+  position: absolute;
+  left: 40px;
+  top: 34px;
+  color: var(--t1);
+  font: 500 38px / 1.1 var(--sans);
+}
+.ptitle b {
+  color: var(--amber);
+  font-weight: 700;
+}
+#plot {
+  position: absolute;
+  left: 0;
+  top: 110px;
+}
+.pnote {
+  position: absolute;
+  left: 40px;
+  bottom: 30px;
+  margin: 0;
+  color: var(--t2);
+  font: 500 30px / 1.2 var(--sans);
+}
+#plot text {
+  font-family: var(--sans);
+}
+/* Pins on the 3D parts, sized for a phone. */
+.pin3d {
+  font: 650 38px / 1.1 var(--sans);
+  padding: 14px 22px;
+}
+.pin3d small {
+  font: 500 30px / 1.2 var(--sans);
+}
+.pin3d.amber b {
+  color: var(--amber);
+}
+.pin3d.num b {
+  display: inline-block;
+  min-width: 44px;
+  color: var(--accent);
+}
+/* Captions at the top, under the app's header. */
+:root[data-format="portrait"] #captions[data-style="frame"] {
+  top: 238px;
+}
+/* The instruments: thin lines, small uppercase mono. */
+#scope {
+  position: absolute;
+  left: var(--safe-left);
+  top: 1252px;
+  width: 900px;
+  height: 230px;
+}
+.pin3d {
+  padding: 0 0 6px;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+  backdrop-filter: none;
+  color: #fff;
+  font: 600 32px / 1.15 "JetBrains Mono Variable", monospace;
+  letter-spacing: 0.04em;
+  text-shadow: 0 0 12px rgb(0 0 0 / 0.9), 0 2px 4px rgb(0 0 0 / 0.8);
+}
+.pin3d small {
+  margin-top: 4px;
+  color: rgb(255 255 255 / 0.72);
+  font: 500 30px / 1.15 var(--sans);
+  letter-spacing: 0;
+  text-transform: none;
+}
+.pin3d b {
+  color: var(--cyan);
+}
+.pin3d b.am {
+  color: var(--amber);
+}
+.pin3d-line {
+  stroke: rgb(255 255 255 / 0.8);
+  stroke-width: 2;
+}
+.pin3d-dot {
+  stroke-width: 2.5;
+}
+.pin3d.ruler {
+  font-size: 36px;
+}
+#topshade {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  height: 560px;
+  background: linear-gradient(180deg, rgb(0 0 0 / 0.74) 0%, rgb(0 0 0 / 0.6) 45%, rgb(0 0 0 / 0) 100%);
+  pointer-events: none;
+}

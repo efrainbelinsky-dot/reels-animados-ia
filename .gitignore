@@ -1,0 +1,12 @@
+node_modules/
+.env
+.env.*
+.herramientas/
+videos/
+renders/
+estudio-3d/films/*/render*
+estudio-3d/node_modules/
+__pycache__/
+*.log
+.DS_Store
+Thumbs.db

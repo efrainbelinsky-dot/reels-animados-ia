@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>How do noise-cancelling headphones erase sound?</title>
+    <link rel="stylesheet" href="../../kit/css/film.css" />
+    <link rel="stylesheet" href="film.css" />
+    <script type="importmap">
+      { "imports": { "three": "../../node_modules/three/build/three.module.min.js", "three/addons/": "../../node_modules/three/examples/jsm/" } }
+    </script>
+    <script src="../../node_modules/gsap/dist/gsap.min.js"></script>
+  </head>
+  <body>
+    <div id="root">
+      <canvas id="space"></canvas>
+
+      <section class="scene" id="hook">
+        <h1 class="display" id="title"><span class="ln">How do noise-cancelling</span><span class="ln">headphones make</span><span class="ln">a noise <em class="key">disappear?</em></span></h1>
+      </section>
+
+      <section class="scene" id="notes">
+        <p class="note" id="note-slow">slowed down, not to scale</p>
+        <p class="note" id="note-scale">to scale</p>
+      </section>
+
+      <section class="scene" id="sum">
+        <p class="lane" id="lane-a">noise</p>
+        <p class="sign" id="sign-plus">+</p>
+        <p class="lane cyan" id="lane-b">flipped copy</p>
+        <p class="sign" id="sign-eq">=</p>
+        <p class="lane white" id="lane-c">what you hear</p>
+        <div id="timeaxis"><i></i><span>time</span></div>
+      </section>
+
+      <section class="scene" id="charts">
+        <div class="glass" id="panel">
+          <div class="ptitle" id="pt-hum"><b>100 Hz hum</b> · 10 ms shown</div>
+          <div class="ptitle" id="pt-squeak"><b>5,000 Hz squeak</b> · 10 ms shown</div>
+          <div class="ptitle" id="pt-clatter"><b>a sudden clatter</b> · 10 ms shown</div>
+          <svg id="plot" width="860" height="960" viewBox="0 0 860 960"></svg>
+          <p class="pnote" id="pn-delay">flipped copy late by 0.033 ms (an example)</p>
+          <p class="pnote" id="pn-ill">an illustration, not a measurement</p>
+        </div>
+      </section>
+
+      <section class="scene" id="end">
+        <h2 class="display" id="poster"><span class="ln">Hear it.</span><span class="ln">Flip it.</span><span class="ln">Play it <em class="key">on time.</em></span></h2>
+      </section>
+    </div>
+    <script type="module" src="film.js"></script>
+  </body>
+</html>
