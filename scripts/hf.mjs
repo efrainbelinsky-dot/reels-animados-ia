@@ -6,6 +6,9 @@ import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const raiz = join(dirname(fileURLToPath(import.meta.url)), '..');
+// Carga .env (clave de ElevenLabs, SETUP.md paso 6): nada mas en el pack lo leia.
+const dotenv = join(raiz, '.env');
+if (existsSync(dotenv)) process.loadEnvFile(dotenv);
 const ext = process.platform === 'win32' ? '.exe' : '';
 const bin = join(raiz, '.herramientas', 'bin');
 const env = { ...process.env, HYPERFRAMES_NO_TELEMETRY: '1', DO_NOT_TRACK: '1' };
